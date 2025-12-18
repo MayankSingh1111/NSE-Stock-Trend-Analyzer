@@ -101,7 +101,7 @@ streamlit run app.py
 
 ## 👤 Author
 
-**Raghav**  
+**Mayank Singh**  
 Aspiring Data Analyst | Python | Streamlit | Power BI
 
 ---
